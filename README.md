@@ -53,6 +53,7 @@ A curated list of **free, zero-signup, browser-based developer utilities, app bu
 - **[BizmatePro JSON Structural Diff](https://www.bizmatepro.xyz/tools/json-diff)** — Compare two JSON objects side-by-side to spot added, removed, or modified fields.
 - **[BizmatePro SQL to JSON Converter](https://www.bizmatepro.xyz/tools/sql-to-json)** — Convert `INSERT INTO` SQL statements into clean JSON object arrays.
 - **[Hoppscotch](https://hoppscotch.io/)** — Open-source lightweight API request builder.
+- **[Kunavo OpenAI to Anthropic API Converter](https://kunavo.com/tools/openai-to-anthropic-converter)** — Convert a Chat Completions JSON body or curl command to a Messages request and inspect fields that moved or were omitted.
 
 ## 📄 PDF & Image Optimization
 - **[BizmatePro Client-Side PDF Suite](https://www.bizmatepro.xyz/?cat=PDF)** — Merge, split, compress, and password-protect PDFs locally in browser RAM without uploading sensitive files.
