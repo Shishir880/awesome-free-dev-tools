@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pure CSS Tooltip Triangle Demo</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      display: grid;
+      place-items: center;
+      min-height: 100vh;
+      background: #f8fafc;
+      margin: 0;
+    }
+    .tooltip {
+      position: relative;
+      background: #111a32;
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      filter: drop-shadow(0 6px 12px rgba(17, 26, 50, 0.18));
+    }
+    .tooltip::after {
+      content: "";
+      position: absolute;
+      top: calc(100% - 1px);
+      left: 50%;
+      transform: translateX(-50%);
+      border-left: 8px solid transparent;
+      border-right: 8px solid transparent;
+      border-top: 8px solid #111a32;
+    }
+  </style>
+</head>
+<body>
+  <div class="tooltip">
+    Pure CSS Triangle Tooltip — generated with BizmatePro
+  </div>
+</body>
+</html>
