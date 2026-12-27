@@ -34,6 +34,7 @@ A curated list of **free, zero-signup, browser-based developer utilities, app bu
 - **[BizmatePro Tweet to Image](https://www.bizmatepro.xyz/tools/tweet-to-image)** — Turn any tweet or quote into a crisp 1200×675 PNG screenshot card (Light/Dark themes + gradient backdrops) with zero watermarks.
 - **[BizmatePro Twitter / X Card & OG Generator](https://www.bizmatepro.xyz/tools/twitter-card-generator)** — Build `twitter:card` and `og:image` meta tags with live X feed previews and Next.js metadata export.
 - **[BizmatePro Reels & TikTok Safe-Zone Checker](https://www.bizmatepro.xyz/tools/reels-safe-zone-checker)** — Preview 9:16 vertical videos with UI overlays so captions and logos never get covered.
+- **[Sofia Instagram Caption Counter](https://www.sofia-post.com/en/tools/character-counter/instagram)** — Check how much space is left in an Instagram caption as you type.
 
 ## 🛡️ Web Security & Infrastructure
 - **[BizmatePro SRI Generator](https://www.bizmatepro.xyz/tools/sri-generator)** — Compute SHA-256, SHA-384, and SHA-512 Subresource Integrity hashes for CDN scripts and stylesheets.
